@@ -9,15 +9,15 @@ class Sbh < Formula
   # URLs, both placeholder checksums) and pushes it to Dicklesworthstone/homebrew-sbh.
   on_macos do
     on_arm do
-      url "https://github.com/Dicklesworthstone/storage_ballast_helper/releases/download/v0.9.4/" \
-          "sbh-v0.9.4-aarch64-apple-darwin.tar.xz"
-      sha256 "11cb84743af1c067481d16cd09b9bf89ce33f9b801c2d27e75ff756933b3a0b3"
+      url "https://github.com/Dicklesworthstone/storage_ballast_helper/releases/download/v0.9.5/" \
+          "sbh-v0.9.5-aarch64-apple-darwin.tar.xz"
+      sha256 "22f03f5ad0595c46966571e3fbc4397f8f5241ec86aca77c46ff50b94d0dea22"
     end
 
     on_intel do
-      url "https://github.com/Dicklesworthstone/storage_ballast_helper/releases/download/v0.9.4/" \
-          "sbh-v0.9.4-x86_64-apple-darwin.tar.xz"
-      sha256 "f8a33cd2d34686b8dc37edb4da0308783aca063a05040f2a6494b7312091c0f0"
+      url "https://github.com/Dicklesworthstone/storage_ballast_helper/releases/download/v0.9.5/" \
+          "sbh-v0.9.5-x86_64-apple-darwin.tar.xz"
+      sha256 "df245b5f0b253e81246e9c68437ecd9b1fd2801d593765958ca9e5212c9b03a7"
     end
   end
 
